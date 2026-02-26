@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rahman Henry Kurnia - Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        html { scroll-behavior: smooth; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+<!-- NAVBAR -->
+<nav class="fixed w-full bg-white/80 backdrop-blur-md shadow-lg z-50 border-b border-gray-200">
+    <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+        <h1 class="font-bold text-xl bg-gradient-to-r from-blue-600 to-indigo-600 text-transparent bg-clip-text">
+            <i class="fas fa-code mr-2 text-blue-600"></i>Rahman Henry
+        </h1>
+        <div class="space-x-8 hidden md:flex">
+            <a href="#home" class="hover:text-blue-600 transition font-medium"><i class="fas fa-home mr-1"></i>Home</a>
+            <a href="#about" class="hover:text-blue-600 transition font-medium"><i class="fas fa-user mr-1"></i>About</a>
+            <a href="#skills" class="hover:text-blue-600 transition font-medium"><i class="fas fa-cog mr-1"></i>Skills</a>
+            <a href="#projects" class="hover:text-blue-600 transition font-medium"><i class="fas fa-project-diagram mr-1"></i>Projects</a>
+            <a href="#contact" class="hover:text-blue-600 transition font-medium"><i class="fas fa-envelope mr-1"></i>Contact</a>
+        </div>
+        <!-- Mobile menu button -->
+        <button class="md:hidden text-gray-600" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')">
+            <i class="fas fa-bars text-2xl"></i>
+        </button>
+    </div>
+    <!-- Mobile menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-200 px-6 py-4">
+        <a href="#home" class="block py-2 hover:text-blue-600"><i class="fas fa-home mr-2"></i>Home</a>
+        <a href="#about" class="block py-2 hover:text-blue-600"><i class="fas fa-user mr-2"></i>About</a>
+        <a href="#skills" class="block py-2 hover:text-blue-600"><i class="fas fa-cog mr-2"></i>Skills</a>
+        <a href="#projects" class="block py-2 hover:text-blue-600"><i class="fas fa-project-diagram mr-2"></i>Projects</a>
+        <a href="#contact" class="block py-2 hover:text-blue-600"><i class="fas fa-envelope mr-2"></i>Contact</a>
+    </div>
+</nav>
+
+<main class="pt-20">
+
+<!-- HOME -->
+<!-- HOME -->
+<section id="home" class="min-h-screen flex items-center bg-gradient-to-br from-blue-50 via-white to-indigo-100">
+    <div class="container mx-auto px-6 text-center">
+        <div class="relative inline-block">
+            <!-- Foto Profil -->
+            <div class="w-40 h-40 rounded-full mx-auto overflow-hidden shadow-xl ring-4 ring-white">
+                <img 
+                    src="IMG/mee.jpg" 
+                    alt="Rahman Henry Kurnia" 
+                    class="w-full h-full object-cover"
+                    onerror="this.onerror=null; this.src='https://via.placeholder.com/200/3b82f6/ffffff?text=RH';"
+                >
+            </div>
+            
+        </div>
+
+        <h1 class="text-4xl md:text-6xl font-bold mt-8 leading-tight">
+            Halo, Saya 
+            <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-600">
+                Rahman Henry Kurnia
+            </span>
+        </h1>
+
+        <div class="flex items-center justify-center gap-3 mt-4">
+            <i class="fas fa-code text-blue-600 text-2xl"></i>
+            <p class="text-xl text-gray-600 font-medium">
+                Fullstack Web Developer (Laravel Focused)
+            </p>
+            <i class="fas fa-database text-indigo-600 text-2xl"></i>
+        </div>
+
+        <p class="max-w-2xl mx-auto mt-6 text-gray-600 text-lg leading-relaxed">
+            <i class="fas fa-quote-left text-blue-400 mr-2"></i>
+            Mahasiswa D4 Teknik Informatika dengan pengalaman membangun sistem berbasis web menggunakan Laravel, MySQL, dan Tailwind CSS. Fokus pada pengembangan backend, database, dan UI modern.
+            <i class="fas fa-quote-right text-blue-400 ml-2"></i>
+        </p>
+
+        <div class="mt-10 flex flex-col sm:flex-row gap-5 justify-center">
+            <a href="#projects" class="bg-gradient-to-r from-blue-600 to-indigo-600 text-white px-8 py-4 rounded-full hover:from-blue-700 hover:to-indigo-700 transition transform hover:scale-105 shadow-lg flex items-center justify-center gap-2">
+                <i class="fas fa-eye"></i> Lihat Proyek
+            </a>
+            <a href="#contact" class="bg-white border-2 border-blue-600 text-blue-600 px-8 py-4 rounded-full hover:bg-blue-50 transition transform hover:scale-105 shadow-lg flex items-center justify-center gap-2">
+                <i class="fas fa-paper-plane"></i> Hubungi Saya
+            </a>
+        </div>
+
+        <!-- Stats -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-20 max-w-4xl mx-auto">
+            <div class="bg-white p-6 rounded-2xl shadow-xl hover:shadow-2xl transition border border-gray-100">
+                <i class="fas fa-clock text-blue-600 text-3xl mb-3"></i>
+                <div class="text-3xl font-bold text-blue-600">3+</div>
+                <div class="text-gray-600 font-medium">Tahun Belajar</div>
+            </div>
+            <div class="bg-white p-6 rounded-2xl shadow-xl hover:shadow-2xl transition border border-gray-100">
+                <i class="fas fa-rocket text-blue-600 text-3xl mb-3"></i>
+                <div class="text-3xl font-bold text-blue-600">5+</div>
+                <div class="text-gray-600 font-medium">Project Selesai</div>
+            </div>
+            <div class="bg-white p-6 rounded-2xl shadow-xl hover:shadow-2xl transition border border-gray-100">
+                <i class="fas fa-microchip text-blue-600 text-3xl mb-3"></i>
+                <div class="text-3xl font-bold text-blue-600">4+</div>
+                <div class="text-gray-600 font-medium">Teknologi Utama</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="py-24 bg-white">
+    <div class="container mx-auto px-6 max-w-5xl">
+        <h2 class="text-4xl font-bold text-center mb-4">
+            <span class="border-b-4 border-blue-600 pb-2">Tentang Saya</span>
+        </h2>
+        <p class="text-center text-gray-500 mb-12">Get to know me better</p>
+
+        <div class="grid md:grid-cols-3 gap-10">
+            <!-- Profile Card with Photo -->
+            <div class="md:col-span-1">
+                <div class="bg-gradient-to-br from-blue-500 to-indigo-600 rounded-3xl p-1 sticky top-24">
+                    <div class="bg-white rounded-3xl p-6 text-center">
+                        <!-- Foto Profil -->
+                        <div class="w-32 h-32 mx-auto mb-4 rounded-2xl overflow-hidden ring-4 ring-blue-100">
+                            <img 
+                                src="IMG/iam.jpg" 
+                                alt="Rahman Henry Kurnia" 
+                                class="w-full h-full object-cover"
+                                onerror="this.onerror=null; this.src='https://via.placeholder.com/150/3b82f6/ffffff?text=RH';"
+                            >
+                        </div>
+                        
+                        <h3 class="text-2xl font-bold">Rahman Henry Kurnia</h3>
+                        <p class="text-blue-600 mb-4">Fullstack Developer</p>
+                        
+                        <div class="space-y-3 text-left">
+                            <p class="flex items-center gap-2">
+                                <i class="fas fa-map-marker-alt text-blue-600 w-5"></i> 
+                                <span>Madiun, Jawa Timur</span>
+                            </p>
+                            <p class="flex items-center gap-2">
+                                <i class="fas fa-envelope text-blue-600 w-5"></i> 
+                                <span class="truncate">rahmankurinia98760@gmail.com</span>
+                            </p>
+                            <p class="flex items-center gap-2">
+                                <i class="fas fa-phone text-blue-600 w-5"></i> 
+                                <span>+62 8564333146</span>
+                            </p>
+                            <p class="flex items-center gap-2">
+                                <i class="fas fa-graduation-cap text-blue-600 w-5"></i> 
+                                <span>IPK 3.76/4.00</span>
+                            </p>
+                        </div>
+
+                        
+                        <div class="flex justify-center gap-3 mt-6 pt-4 border-t border-gray-100">
+                            <a href="#" class="w-10 h-10 bg-blue-100 rounded-xl flex items-center justify-center hover:bg-blue-600 hover:text-white transition">
+                                <i class="fab fa-linkedin-in text-blue-600 hover:text-white"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 bg-blue-100 rounded-xl flex items-center justify-center hover:bg-blue-600 hover:text-white transition">
+                                <i class="fab fa-github text-blue-600 hover:text-white"></i>
+                            </a>
+                            <a href="#" class="w-10 h-10 bg-blue-100 rounded-xl flex items-center justify-center hover:bg-blue-600 hover:text-white transition">
+                                <i class="fab fa-instagram text-blue-600 hover:text-white"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bio & Education -->
+            <div class="md:col-span-2 space-y-8">
+                <div class="bg-gray-50 p-8 rounded-3xl">
+                    <h3 class="text-2xl font-semibold mb-4">
+                        <i class="fas fa-user text-blue-600 mr-3"></i>Bio
+                    </h3>
+                    <p class="text-gray-600 leading-relaxed text-lg">
+                        Saya mahasiswa semester 6 Teknik Informatika Politeknik Negeri Jember dengan IPK 3,75. 
+                        Berpengalaman sebagai UI/UX Designer, Front-End Developer, dan Fullstack Web Developer. 
+                        Terbiasa menggunakan Laravel dengan arsitektur MVC, mengelola database MySQL, 
+                        serta membangun antarmuka responsif menggunakan Tailwind CSS dan Bootstrap. 
+                        Saat ini saya juga merupakan peserta Studi Independen Pijak berkolaborasi dengan IBM SkillBuild 
+                        pada Learning Path AI Engineer, yang berfokus pada fundamental machine learning, data processing, 
+                        dan penerapan solusi berbasis AI untuk kebutuhan industri.
+                    </p>
+                </div>
+
+                <div class="bg-gray-50 p-8 rounded-3xl">
+                    <h3 class="text-2xl font-semibold mb-4">
+                        <i class="fas fa-graduation-cap text-blue-600 mr-3"></i>Pendidikan Tinggi
+                    </h3>
+                    <div class="border-l-4 border-blue-600 pl-4">
+                        <h4 class="font-bold text-xl">D4 Teknik Informatika</h4>
+                        <p class="text-blue-600">Politeknik Negeri Jember</p>
+                        <p class="text-gray-500">2023 - Sekarang</p>
+                        <p class="text-gray-600 mt-2">IPK: 3.76/4.00</p>
+                    </div>
+                </div>
+
+                <div class="bg-gray-50 p-8 rounded-3xl">
+                    <h3 class="text-2xl font-semibold mb-4">
+                        <i class="fas fa-school text-blue-600 mr-3"></i>Pendidikan Menengah
+                    </h3>
+                    <div class="border-l-4 border-blue-600 pl-4">
+                        <h4 class="font-bold text-xl">Teknik Komputer dan Jaringan</h4>
+                        <p class="text-blue-600">SMK Negeri 1 Jiwan</p>
+                        <p class="text-gray-500">2020 - 2023</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- PROFESSIONAL PROGRAM & COMPETENCY DEVELOPMENT -->
+<section id="professional" class="py-24 bg-white">
+    <div class="container mx-auto px-6 max-w-6xl">
+        <h2 class="text-4xl font-bold text-center mb-4">
+            <span class="border-b-4 border-blue-600 pb-2">Program Profesional & Pengembangan Kompetensi</span>
+        </h2>
+        <p class="text-center text-gray-500 mb-12">Pengembangan diri dan sertifikasi profesional</p>
+
+        <div class="grid md:grid-cols-2 gap-8">
+            <!-- Studi Independen -->
+            <div class="bg-gradient-to-b from-gray-50 to-white p-8 rounded-3xl shadow-xl hover:shadow-2xl transition transform hover:-translate-y-2">
+                <div class="flex items-center gap-4 mb-6">
+                    <div class="w-14 h-14 bg-blue-100 rounded-2xl flex items-center justify-center">
+                        <i class="fas fa-laptop-code text-blue-600 text-3xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-semibold">Studi Independen</h3>
+                </div>
+                <div class="border-l-4 border-blue-600 pl-4 mb-4">
+                    <h4 class="font-bold text-xl">Pijak Collaboration with IBM SkillBuild</h4>
+                    <p class="text-blue-600 font-medium">Learning Path: AI Engineer</p>
+                    <p class="text-gray-500 text-sm mt-1">Feb 2026 - Sekarang</p>
+                </div>
+                <p class="text-gray-600 leading-relaxed">
+                    Mengikuti program intensif pengembangan kompetensi AI Engineer yang berfokus pada 
+                    machine learning, data processing, problem solving, dan penerapan AI dalam solusi industri.
+                </p>
+                <div class="mt-6 grid grid-cols-2 gap-3">
+                    <div class="bg-white p-3 rounded-xl shadow-sm border border-gray-100">
+                        <i class="fas fa-check-circle text-blue-600 mr-1"></i>
+                        <span class="text-sm">Machine Learning</span>
+                    </div>
+                    <div class="bg-white p-3 rounded-xl shadow-sm border border-gray-100">
+                        <i class="fas fa-check-circle text-blue-600 mr-1"></i>
+                        <span class="text-sm">Data Processing</span>
+                    </div>
+                    <div class="bg-white p-3 rounded-xl shadow-sm border border-gray-100">
+                        <i class="fas fa-check-circle text-blue-600 mr-1"></i>
+                        <span class="text-sm">Problem Solving AI</span>
+                    </div>
+                    <div class="bg-white p-3 rounded-xl shadow-sm border border-gray-100">
+                        <i class="fas fa-check-circle text-blue-600 mr-1"></i>
+                        <span class="text-sm">Industry Approach</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sertifikasi & Pelatihan Lainnya (placeholder untuk konten tambahan) -->
+            <div class="bg-gradient-to-b from-gray-50 to-white p-8 rounded-3xl shadow-xl hover:shadow-2xl transition transform hover:-translate-y-2">
+                <div class="flex items-center gap-4 mb-6">
+                    <div class="w-14 h-14 bg-green-100 rounded-2xl flex items-center justify-center">
+                        <i class="fas fa-certificate text-green-600 text-3xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-semibold">Sertifikasi</h3>
+                </div>
+                
+                <div class="space-y-4">
+                    <div class="border-l-4 border-green-600 pl-4">
+                        <h4 class="font-bold text-lg">IBM AI Engineering Professional Certificate</h4>
+                        <p class="text-green-600">(In Progress)</p>
+                    </div>
+                    
+                </div>
+
+                
+            </div>
+
+           
+        </div>
+    </div>
+</section>
+<!-- SKILLS -->
+<section id="skills" class="py-24 bg-gradient-to-b from-gray-50 to-white">
+    <div class="container mx-auto px-6 max-w-6xl">
+        <h2 class="text-4xl font-bold text-center mb-4">
+            <span class="border-b-4 border-blue-600 pb-2">Keahlian</span>
+        </h2>
+        <p class="text-center text-gray-500 mb-12">Teknologi dan tools yang saya kuasai</p>
+
+        <div class="grid md:grid-cols-2 gap-8">
+            <!-- Frontend -->
+            <div class="bg-white p-8 rounded-3xl shadow-xl hover:shadow-2xl transition">
+                <div class="flex items-center gap-4 mb-6">
+                    <div class="w-12 h-12 bg-blue-100 rounded-2xl flex items-center justify-center">
+                        <i class="fas fa-paint-brush text-blue-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-semibold">Frontend Development</h3>
+                </div>
+                <div class="space-y-4">
+                    <div>
+                        <div class="flex justify-between mb-2">
+                            <span><i class="fab fa-html5 text-orange-600 mr-2"></i>HTML & CSS</span>
+                            <span class="text-blue-600 font-semibold">90%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2.5">
+                            <div class="bg-gradient-to-r from-blue-500 to-indigo-500 h-2.5 rounded-full" style="width: 90%"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between mb-2">
+                            <span><i class="fab fa-js text-yellow-500 mr-2"></i>JavaScript</span>
+                            <span class="text-blue-600 font-semibold">75%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2.5">
+                            <div class="bg-gradient-to-r from-blue-500 to-indigo-500 h-2.5 rounded-full" style="width: 75%"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between mb-2">
+                            <span><i class="fab fa-tailwindcss text-blue-400 mr-2"></i>Tailwind CSS</span>
+                            <span class="text-blue-600 font-semibold">85%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2.5">
+                            <div class="bg-gradient-to-r from-blue-500 to-indigo-500 h-2.5 rounded-full" style="width: 85%"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between mb-2">
+                            <span><i class="fab fa-bootstrap text-purple-600 mr-2"></i>Bootstrap</span>
+                            <span class="text-blue-600 font-semibold">80%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2.5">
+                            <div class="bg-gradient-to-r from-blue-500 to-indigo-500 h-2.5 rounded-full" style="width: 80%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Backend -->
+            <div class="bg-white p-8 rounded-3xl shadow-xl hover:shadow-2xl transition">
+                <div class="flex items-center gap-4 mb-6">
+                    <div class="w-12 h-12 bg-green-100 rounded-2xl flex items-center justify-center">
+                        <i class="fas fa-server text-green-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-semibold">Backend Development</h3>
+                </div>
+                <div class="space-y-4">
+                    <div>
+                        <div class="flex justify-between mb-2">
+                            <span><i class="fab fa-php text-purple-600 mr-2"></i>PHP</span>
+                            <span class="text-blue-600 font-semibold">85%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2.5">
+                            <div class="bg-gradient-to-r from-green-500 to-emerald-500 h-2.5 rounded-full" style="width: 85%"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between mb-2">
+                            <span><i class="fas fa-bolt text-red-500 mr-2"></i>Laravel</span>
+                            <span class="text-blue-600 font-semibold">80%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2.5">
+                            <div class="bg-gradient-to-r from-green-500 to-emerald-500 h-2.5 rounded-full" style="width: 80%"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between mb-2">
+                            <span><i class="fas fa-database text-blue-500 mr-2"></i>MySQL</span>
+                            <span class="text-blue-600 font-semibold">85%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2.5">
+                            <div class="bg-gradient-to-r from-green-500 to-emerald-500 h-2.5 rounded-full" style="width: 85%"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between mb-2">
+                            <span><i class="fab fa-python text-blue-400 mr-2"></i>Python</span>
+                            <span class="text-blue-600 font-semibold">65%</span>
+                        </div>
+                        <div class="w-full bg-gray-200 rounded-full h-2.5">
+                            <div class="bg-gradient-to-r from-green-500 to-emerald-500 h-2.5 rounded-full" style="width: 65%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tools -->
+        <div class="mt-10 bg-white p-8 rounded-3xl shadow-xl">
+            <h3 class="text-2xl font-semibold mb-8 text-center">Tools & Lainnya</h3>
+            <div class="grid grid-cols-3 md:grid-cols-6 gap-6">
+                <div class="text-center p-4 bg-gray-50 rounded-2xl hover:bg-blue-50 transition">
+                    <i class="fab fa-git-alt text-3xl text-orange-600 mb-2"></i>
+                    <div class="text-sm font-medium">Git</div>
+                </div>
+                <div class="text-center p-4 bg-gray-50 rounded-2xl hover:bg-blue-50 transition">
+                    <i class="fab fa-github text-3xl text-gray-800 mb-2"></i>
+                    <div class="text-sm font-medium">GitHub</div>
+                </div>
+                <div class="text-center p-4 bg-gray-50 rounded-2xl hover:bg-blue-50 transition">
+                    <i class="fas fa-code text-3xl text-blue-600 mb-2"></i>
+                    <div class="text-sm font-medium">VS Code</div>
+                </div>
+                <div class="text-center p-4 bg-gray-50 rounded-2xl hover:bg-blue-50 transition">
+                    <i class="fab fa-figma text-3xl text-purple-600 mb-2"></i>
+                    <div class="text-sm font-medium">Figma</div>
+                </div>
+                <div class="text-center p-4 bg-gray-50 rounded-2xl hover:bg-blue-50 transition">
+                    <i class="fab fa-trello text-3xl text-blue-500 mb-2"></i>
+                    <div class="text-sm font-medium">Trello</div>
+                </div>
+                <div class="text-center p-4 bg-gray-50 rounded-2xl hover:bg-blue-50 transition">
+                    <i class="fas fa-paint-brush text-3xl text-pink-500 mb-2"></i>
+                    <div class="text-sm font-medium">Canva</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="py-24 bg-white">
+    <div class="container mx-auto px-6 max-w-6xl">
+        <h2 class="text-4xl font-bold text-center mb-4">
+            <span class="border-b-4 border-blue-600 pb-2">Proyek</span>
+        </h2>
+        <p class="text-center text-gray-500 mb-12">Beberapa proyek yang telah saya kerjakan</p>
+
+        <div class="grid md:grid-cols-3 gap-8">
+            <!-- Project 1 -->
+            <div class="group bg-gradient-to-b from-gray-50 to-white p-6 rounded-3xl shadow-xl hover:shadow-2xl transition transform hover:-translate-y-2">
+                <a href="https://tkpintar.pbltifnganjuk.com" target="_blank" rel="noopener noreferrer" class="block">
+                    <div class="h-40 rounded-2xl overflow-hidden mb-4 relative">
+                        <img src="IMG/TKPINTAR.png" alt="Sistem Website TK Pintar" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                        <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-20 transition duration-500 flex items-center justify-center">
+                            <span class="bg-white text-blue-600 px-4 py-2 rounded-full opacity-0 group-hover:opacity-100 transform translate-y-4 group-hover:translate-y-0 transition duration-500 font-semibold text-sm">
+                                <i class="fas fa-external-link-alt mr-2"></i>Kunjungi Website
+                            </span>
+                        </div>
+                    </div>
+                </a>
+                
+                <h3 class="font-bold text-xl mb-2 group-hover:text-blue-600 transition">
+                    <i class="fas fa-graduation-cap text-blue-600 mr-2"></i>Sistem Website TK Pintar
+                </h3>
+                <p class="text-gray-600 mb-3">
+                    Sistem manajemen sekolah berbasis Laravel dengan autentikasi, CRUD data, dashboard admin, dan UI modern.
+                </p>
+                <div class="flex flex-wrap gap-2 mb-4">
+                    <span class="px-3 py-1 bg-blue-100 text-blue-800 rounded-full text-xs"><i class="fab fa-laravel mr-1"></i>Laravel</span>
+                    <span class="px-3 py-1 bg-blue-100 text-blue-800 rounded-full text-xs"><i class="fas fa-database mr-1"></i>MySQL</span>
+                    <span class="px-3 py-1 bg-blue-100 text-blue-800 rounded-full text-xs"><i class="fab fa-tailwindcss mr-1"></i>Tailwind</span>
+                </div>
+                
+                
+            </div>
+
+            <!-- Project 2 -->
+            <div class="group bg-gradient-to-b from-gray-50 to-white p-6 rounded-3xl shadow-xl hover:shadow-2xl transition transform hover:-translate-y-2">
+                <a href="https://dktnganjuk.pbltifnganjuk.com" target="_blank" rel="noopener noreferrer" class="block">
+                    <div class="h-40 rounded-2xl overflow-hidden mb-4 relative">
+                        <img src="IMG/DKTCARE.png" alt="Website DKTCare" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                        <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-20 transition duration-500 flex items-center justify-center">
+                            <span class="bg-white text-blue-600 px-4 py-2 rounded-full opacity-0 group-hover:opacity-100 transform translate-y-4 group-hover:translate-y-0 transition duration-500 font-semibold text-sm">
+                                <i class="fas fa-external-link-alt mr-2"></i>Kunjungi Website
+                            </span>
+                        </div>
+                    </div>
+                </a>
+                
+                <h3 class="font-bold text-xl mb-2 group-hover:text-blue-600 transition">
+                    <i class="fas fa-hospital text-blue-600 mr-2"></i>Website DKTCare
+                </h3>
+                <p class="text-gray-600 mb-3">
+                    Website layanan kesehatan dengan desain UI/UX responsif menggunakan HTML, CSS, PHP, dan Bootstrap.
+                </p>
+                <div class="flex flex-wrap gap-2 mb-4">
+                    <span class="px-3 py-1 bg-blue-100 text-blue-800 rounded-full text-xs"><i class="fab fa-html5 mr-1"></i>HTML</span>
+                    <span class="px-3 py-1 bg-blue-100 text-blue-800 rounded-full text-xs"><i class="fab fa-css3 mr-1"></i>CSS</span>
+                    <span class="px-3 py-1 bg-blue-100 text-blue-800 rounded-full text-xs"><i class="fab fa-php mr-1"></i>PHP</span>
+                    <span class="px-3 py-1 bg-blue-100 text-blue-800 rounded-full text-xs"><i class="fab fa-bootstrap mr-1"></i>Bootstrap</span>
+                </div>
+                
+            </div>
+
+            <!-- Project 3 -->
+            <div class="group bg-gradient-to-b from-gray-50 to-white p-6 rounded-3xl shadow-xl hover:shadow-2xl transition transform hover:-translate-y-2">
+                <a href="https://drive.google.com/drive/folders/1H8UQ9kuJrWR0RioqEbrwEc7NepKbjLxu" target="_blank" rel="noopener noreferrer" class="block">
+                    <div class="h-40 rounded-2xl overflow-hidden mb-4 relative">
+                        <img src="IMG/HYDROSEE.png" alt="HydroSee - IoT Monitoring" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                        <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-20 transition duration-500 flex items-center justify-center">
+                            <span class="bg-white text-blue-600 px-4 py-2 rounded-full opacity-0 group-hover:opacity-100 transform translate-y-4 group-hover:translate-y-0 transition duration-500 font-semibold text-sm">
+                                <i class="fas fa-external-link-alt mr-2"></i>Coba Aplikasi
+                            </span>
+                        </div>
+                    </div>
+                </a>
+                
+                <h3 class="font-bold text-xl mb-2 group-hover:text-blue-600 transition">
+                    <i class="fas fa-microchip text-blue-600 mr-2"></i>HydroSee - IoT Monitoring
+                </h3>
+                <p class="text-gray-600 mb-3">
+                    Aplikasi monitoring IoT untuk deteksi hama tanaman menggunakan Flutter dan menampilkan data real-time.
+                </p>
+                <div class="flex flex-wrap gap-2 mb-4">
+                    <span class="px-3 py-1 bg-blue-100 text-blue-800 rounded-full text-xs"><i class="fas fa-mobile-alt mr-1"></i>Flutter</span>
+                    <span class="px-3 py-1 bg-blue-100 text-blue-800 rounded-full text-xs"><i class="fas fa-code mr-1"></i>Dart</span>
+                    <span class="px-3 py-1 bg-blue-100 text-blue-800 rounded-full text-xs"><i class="fas fa-wifi mr-1"></i>IoT</span>
+                </div>
+                
+                
+            </div>
+        </div>
+    </div>
+</section>
+<!-- CONTACT -->
+<section id="contact" class="py-24 bg-gradient-to-br from-blue-50 via-white to-indigo-100">
+    <div class="container mx-auto px-6 max-w-5xl">
+        <h2 class="text-4xl font-bold text-center mb-4">
+            <span class="border-b-4 border-blue-600 pb-2">Hubungi Saya</span>
+        </h2>
+        <p class="text-center text-gray-500 mb-12">Terbuka untuk kolaborasi dan kesempatan magang</p>
+
+        <div class="grid md:grid-cols-3 gap-8">
+            <!-- Contact Info Cards -->
+            <div class="bg-white p-8 rounded-3xl shadow-xl text-center hover:shadow-2xl transition transform hover:-translate-y-1">
+                <div class="w-16 h-16 bg-blue-100 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                    <i class="fas fa-map-marker-alt text-blue-600 text-2xl"></i>
+                </div>
+                <h3 class="font-semibold mb-2">Lokasi</h3>
+                <p class="text-gray-600">Madiun, Jawa Timur</p>
+            </div>
+            
+            <div class="bg-white p-8 rounded-3xl shadow-xl text-center hover:shadow-2xl transition transform hover:-translate-y-1">
+                <div class="w-16 h-16 bg-blue-100 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                    <i class="fas fa-envelope text-blue-600 text-2xl"></i>
+                </div>
+                <h3 class="font-semibold mb-2">Email</h3>
+                <p class="text-gray-600 break-all">rahmankurinia98760@gmail.com</p>
+            </div>
+            
+            <div class="bg-white p-8 rounded-3xl shadow-xl text-center hover:shadow-2xl transition transform hover:-translate-y-1">
+                <div class="w-16 h-16 bg-blue-100 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                    <i class="fas fa-phone text-blue-600 text-2xl"></i>
+                </div>
+                <h3 class="font-semibold mb-2">Telepon</h3>
+                <p class="text-gray-600">+62 8564333146</p>
+            </div>
+        </div>
+
+        <!-- Social Media -->
+        <div class="mt-12 text-center">
+            <h3 class="text-2xl font-semibold mb-6">Follow & Connect</h3>
+            <div class="flex justify-center gap-6">
+                <a href="https://www.linkedin.com/in/rahman-henry-kurnia-188433361" class="w-16 h-16 bg-gradient-to-r from-blue-500 to-blue-700 text-white rounded-2xl flex items-center justify-center hover:scale-110 transition transform shadow-lg hover:shadow-xl">
+                    <i class="fab fa-linkedin-in text-2xl"></i>
+                </a>
+                <a href="https://instagram.com/_hnryyyk" class="w-16 h-16 bg-gradient-to-r from-purple-500 to-pink-600 text-white rounded-2xl flex items-center justify-center hover:scale-110 transition transform shadow-lg hover:shadow-xl">
+                    <i class="fab fa-instagram text-2xl"></i>
+                </a>
+                <a href="https://github.com/henrykurnia" class="w-16 h-16 bg-gray-800 text-white rounded-2xl flex items-center justify-center hover:scale-110 transition transform shadow-lg hover:shadow-xl">
+                    <i class="fab fa-github text-2xl"></i>
+                </a>
+                
+            </div>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="bg-gray-900 text-white py-8">
+    <div class="container mx-auto px-6 text-center">
+        <p class="text-gray-400">© 2026 Rahman Henry Kurnia</p>
+    </div>
+</footer>
+
+<!-- Simple script for mobile menu -->
+<script>
+    // Close mobile menu when clicking a link
+    document.querySelectorAll('#mobile-menu a').forEach(link => {
+        link.addEventListener('click', () => {
+            document.getElementById('mobile-menu').classList.add('hidden');
+        });
+    });
+</script>
+
+</body>
+</html>
